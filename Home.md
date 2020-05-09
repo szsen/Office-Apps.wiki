@@ -1,5 +1,4 @@
-# [Biology Meets Programming: Bioinformatics for Beginners
-by University of California San Diego](https://www.coursera.org/learn/bioinformatics/home/welcome)
+# [Biology Meets Programming: Bioinformatics for Beginners by University of California San Diego](https://www.coursera.org/learn/bioinformatics/home/welcome)
 
 Repo consisting of exercises from the Coursera course 
 
